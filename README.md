@@ -1,0 +1,2 @@
+# Automated-road-damage-detection-using-uav-images-and-deep-learning-techniques
+**Automated road damage detection using UAV images and deep learning drones to capture high-resolution road images, which are then processed with CNNs and AI models to identify cracks, potholes, and surface wear. This approach enables faster, cost-effective, and accurate road monitoring, improving maintenance planning and transportation safety.
